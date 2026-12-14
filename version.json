@@ -1,1 +1,12 @@
-{"versionCode": 3, "versionName": "1.2", "minVersionCode": 0, "aktif": true, "pesanBlokir": "Akses dinonaktifkan. Hubungi admin.", "blokirDevice": [], "apkUrl": "https://github.com/Boymalmsteen/so-apk-update/releases/latest/download/SO_APK.apk", "catatan": "Fitur kontrol akses"}
+{
+  "versionCode": 4,
+  "versionName": "1.3",
+  "minVersionCode": 0,
+  "aktif": true,
+  "pesanBlokir": "Akses dinonaktifkan. Hubungi admin.",
+  "blokirToko": [],
+  "blokirNik": [],
+  "blokirDevice": [],
+  "apkUrl": "https://github.com/Boymalmsteen/so-apk-update/releases/latest/download/SO_APK.apk",
+  "catatan": "Blokir per toko/NIK"
+}
